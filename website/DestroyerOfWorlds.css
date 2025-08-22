@@ -1,0 +1,47 @@
+body {
+	background-color: white;
+	font-family:"Comic Sans MS", "Comic Sans", cursive;
+	font-size: 12pt;
+	color: lightgreen;
+	text-align: center;
+}
+h1 {
+	display: inline-block;
+	background-color: pink;
+	font-size: 32pt;
+	color: red;
+	padding: 5px 10px;
+	margin: 200px auto;
+	text-align: left;
+}
+h2 {
+	text-align:left;
+	background-color: #800000;
+	color:green
+}
+
+p {
+	font-family: "Times New Roman", Times, serif;
+	font-size: 24pt;
+	color: black;
+	text-align: right;
+}
+p.shrt {
+	display:inline-block;
+	background-color:lightyellow;
+	width:600px;
+	padding:5px 10px;
+	margin: 10px 0;
+	text-align: center;
+}
+.row {
+	display:flex;
+}
+
+li{
+	text-align: left;
+}
+
+a{
+
+}
