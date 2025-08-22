@@ -1,0 +1,1 @@
+This resository stores an exceptionally basic HTML website created for a cybersecurity assignment. Should the owner(s) of any copyrighted material used for educational purposes within request the removal of said material, it will be removed at my earliest convenience.
